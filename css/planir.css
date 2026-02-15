@@ -1,0 +1,58 @@
+@media (max-width: 1439px) {
+    
+    .planirovka-content {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: repeat(3, 650px);
+        gap: 30px;
+        justify-content: center;
+    }
+
+    .plan-card {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+}
+
+@media (max-width: 833px) {
+
+    .planirovka-content {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(4, 650px);
+    }
+
+    .plan-card {
+        width: 350px;
+    }
+}
+
+@media (max-width: 374px) {
+    
+    .planirovka-content {
+        grid-template-columns: 1fr;
+        grid-template-rows: repeat(6, 450px);
+    }
+
+    .plan-card {
+        height: 450px;        
+    }
+
+    .plan-card img {
+        width: 100%;
+        height: 270px;
+    }
+
+    .plan-card h4 {
+        margin-block-start: 0;
+        margin-block-end: 0;
+    }
+
+    .plan-card p {
+        line-height: 120%;
+    }
+
+    .plan-card button {
+        width: 100%;
+    }
+}

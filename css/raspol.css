@@ -1,0 +1,18 @@
+@media (max-width: 1439px) {
+    .raspol-content {
+        width: 100%;
+        height: 825px;
+    }
+}
+
+@media (max-width: 833px) {
+    .raspol-content {
+        height: 574px;
+    }
+}
+
+@media (max-width: 374px) {
+    .raspol-content {
+        height: 500px;
+    }
+}

@@ -1,0 +1,181 @@
+@import url('fonts.css');
+@import url('header.css');
+@import url('hero.css');
+@import url('oproekte.css');
+@import url('infra.css');
+@import url('podrobno.css');
+@import url('cons.css');
+@import url('footer.css');
+@import url('raspol.css');
+@import url('planir.css');
+
+
+h1,
+h2 {
+    font-family: 'Mon-Bold';
+    font-size: 72px;
+    line-height: 140%;   
+}
+
+h2 {
+    font-size: 52px;
+    line-height: 100%;
+}
+
+h3 {
+    font-family: 'Mon-SB';
+    font-size: 36px;
+    line-height: 140%;
+}
+
+h4 {
+    font-family: 'Mon-Med';
+    font-size: 24px;
+    line-height: 150%;
+}
+
+p {
+    font-family: 'Mon-Reg';
+    font-size: 18px;
+    line-height: 160%;
+    color: #9c9c9c;
+}
+
+a {
+    font-family: 'Mon-SB';
+    font-size: 16px;
+    color: #9c9c9c;
+    text-decoration: none;
+}
+
+a:hover {
+    color: black;
+}
+
+.hr-v2 {
+    width: 75%;
+}
+
+
+hr {
+    border-color: black;
+}
+
+body {
+    margin: 0;
+}
+
+
+body,
+main {
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    gap: 100px;
+}
+
+.oproekte,
+.infra,
+.podrobno,
+.raspol {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    padding: 0 7%;
+}
+
+.podrobno,
+.infra {
+    gap: 0px;
+}
+
+.cons,
+footer {
+    background-color: #2c3878;
+    display: flex;
+    padding: 5% 7%;
+}
+
+footer {
+    padding: 3% 7%;
+}
+
+
+
+
+
+@media (max-width: 1439px) {}
+
+@media (max-width: 833px) {
+    h1 {
+        font-size: 40px;
+    }
+
+    h2 {
+        font-size: 32px;
+    }
+
+    a {
+        font-size: 14px;
+    }
+
+    footer {
+        padding: 5% 7%;
+        justify-content: space-between;
+        gap: 0;
+    }
+}
+
+@media (max-width: 374px) {
+
+    h1,
+    h2 {
+        font-size: 24px;
+    }
+
+    h3 {
+        font-size: 20px;
+    }
+
+    h4 {
+        font-size: 18px;
+    }
+
+    p {
+        font-size: 16px;
+    }
+
+    main {
+        gap: 50px;
+    }
+
+    .hr-v2 {
+        width: 60%;
+    }
+
+    .oproekte,
+    .infra,
+    .podrobno,
+    .cons,
+    .raspol {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        padding: 0 2%;
+    }
+
+    .cons {
+        gap: 50px;
+        padding: 0 2% 50px 2%;
+    }
+
+    footer {
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-rows: repeat(2, 50px);
+        align-items: center;
+        padding: 50px 2%;
+    }
+}

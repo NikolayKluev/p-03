@@ -1,0 +1,35 @@
+@media (max-width: 1439px) {
+    .footer-logo {
+        color: white;
+        width: 50%;
+    }
+
+    address {
+        font-family: 'Mon-Med';
+        font-size: 32px;
+        color: white;
+        font-style: normal;
+    }
+}
+
+@media (max-width: 833px) {
+    
+       
+    .footer-logo {
+        width: 40%;
+    }
+}
+
+@media (max-width: 374px) {
+    
+    .footer-logo,
+    address {
+        font-size: 24px;
+    }
+
+    .footer-logo {
+        width: 100%;
+        grid-row: 2;
+    }
+    
+}

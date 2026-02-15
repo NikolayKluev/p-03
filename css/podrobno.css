@@ -1,0 +1,52 @@
+@media (max-width: 1439px) { 
+
+    .podrobno-content {
+        display: flex;
+        align-items: center;
+        gap: 20%;        
+        margin: 0 0 2% 1%;
+    }
+
+    .podrobno ul {
+        margin-block-start: 0;
+        margin-block-end: 0;          
+    }
+
+    .podrobno ul li {
+        margin: -20px;
+    }
+
+    .podrobno ul li::marker {
+        color: #9c9c9c;
+    }
+
+    .button-pod {
+        width: 230px;
+    }
+}
+
+@media (max-width: 833px) {
+    
+    .podrobno-content {
+        gap: 10%;
+    }
+
+    .podrobno-content img {
+        width: 113px;
+        height: 113px;
+    }
+}
+
+@media (max-width: 374px) {
+
+    .podrobno-content {
+        flex-direction: column;
+        gap: 30px;
+        margin: 0;
+        align-items: start;
+    }
+
+    .podrobno-content div {
+        width: 95%;
+    }    
+}

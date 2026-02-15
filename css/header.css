@@ -1,0 +1,87 @@
+@media (max-width: 1439px) {
+    header {
+        display: flex;
+        justify-content: space-between;
+        padding: 2vh 7% 0 7%;
+        align-items: center;
+    }
+
+    .header-logo,
+    .footer-logo {
+        font-family: 'Mon-Bold';
+        font-size: 32px;
+        cursor: pointer;
+    }
+
+    nav ul {
+        display: flex;
+        gap: 40px;
+        list-style-type: none;
+        justify-content: end;
+        align-items: center;
+    }
+
+    .button-phone {
+        display: none;
+    }    
+
+    .button,
+    .button-pod {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 190px;
+        height: 50px;
+        background-color: #2C3878;
+        font-family: 'Mon-Med';
+        font-size: 14px;
+        color: white;
+        cursor: pointer;
+    }    
+}
+
+@media (max-width: 833px) {
+
+    .header-logo {
+        font-size: 20px;
+    }
+    
+    nav ul li:first-child {
+        display: none;
+    }
+
+    .button {
+        width: 170px;
+        height: 45px;        
+    }
+}
+
+@media (max-width: 374px) {
+
+    header {
+        padding: 1vh 2%;
+    }
+    
+    .button-phone {
+        display: flex;
+        width: 65px;
+        height: 50px;
+        background-color: #2C3878;
+        justify-content: center;
+        align-items: center;
+    }
+
+    nav ul {
+        margin-block-start: 0;
+        margin-block-end: 0;
+    }
+
+    .button-phone img {
+        width: 25px;
+        height: 25px;
+    }
+    
+    nav ul li:not(:last-child) {
+        display: none;
+    }
+}
