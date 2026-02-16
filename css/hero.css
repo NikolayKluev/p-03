@@ -25,7 +25,8 @@
         width: 45%;
     }
 
-    .hero-image img {
+    .hero-image img,
+    .hero-image-v2 {
         width: 100%;
     }
 
@@ -87,6 +88,11 @@
         line-height: 140%;
     }
 
+    .hero-image-v2 img {
+        width: 100%;
+        transform: rotateY(180deg);
+    }
+
     .param {
         flex-direction: row;
         top: 0;
@@ -99,7 +105,8 @@
         top: 283px;
         left: 525px;
         position: absolute;  
-        width: 236px;    
+        width: 236px;   
+        z-index: 1; 
     }
 
     .param-v3 {
