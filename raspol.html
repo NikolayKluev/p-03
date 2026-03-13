@@ -26,14 +26,14 @@
 
     <main>
 
-        <section class="hero">
+        <section class="hero" id="hero">
             <div class="hero-header">
                 <h2>БК “Ясенево” расположен в районе с готовой инфраструктурой</h2>
                 <div class="hr-hero-v2">
                     <hr>
                 </div>
             </div>
-            <div class="param-v2">
+            <div class="param-v2" id="param">
                 <div class="min-v2">
                     <div class="text-big">1 мин</div>
                     <div class="text-little">пешком от метро</div>
@@ -51,7 +51,7 @@
             </div>
         </section>
 
-        <section class="raspol">
+        <section class="raspol" id="raspol">
             <div class="oproekte-header">
                 <div class="header-text">
                     <p>РАСПОЛОЖЕНИЕ</p>
@@ -60,11 +60,16 @@
                     </div>
                 </div>                
             </div>
-            <div class="raspol-content"></div>
+            <div class="map">
+                <iframe
+                    src="https://yandex.ru/map-widget/v1/?ll=37.489893%2C55.631955&utm_campaign=desktop&utm_medium=search&utm_source=maps&z=16.38"
+                    width="100%" height="100%" allowfullscreen="true">
+                </iframe>
+            </div>
         </section>
 
 
-        <section class="infra">
+        <section class="infra" id="infra">
             <div class="oproekte-header">
                 <div class="header-text">
                     <p>ИНФРАСТРУКТУРА</p>
@@ -98,7 +103,7 @@
             </div>
         </section>
 
-        <section class="podrobno">
+        <section class="podrobno" id="podrobno">
             <div class="oproekte-header">
                 <div class="header-text">
                     <p>ПОДРОБНО</p>
@@ -131,7 +136,7 @@
             <button class="button-pod">Скачать презентацию</button>
         </section>
 
-        <section class="cons">
+        <section class="cons" id="cons">
             <p>
                 Подберем лучшее помещение под ваши задачи, основываясь на аналитике бизнес-среды в локации.
             </p>
@@ -152,6 +157,9 @@
             +7 (495) 221-40-22
         </address>
     </footer>
+    <script src="scripts/pos_param.js"></script>
+    <script type="module" src="scripts/appearence_card.js"></script>    
+    <script type="module" src="scripts/appearence_sec_page.js"></script>
 </body>
 
 </html>

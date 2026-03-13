@@ -1,9 +1,7 @@
-@media (max-width: 1439px) {
-    
-    .planirovka-content {
+.planirovka-content {
         display: grid;
         grid-template-columns: repeat(3, 1fr);
-        grid-template-rows: repeat(3, 650px);
+        grid-template-rows: repeat(3, 750px);
         gap: 30px;
         justify-content: center;
     }
@@ -13,6 +11,16 @@
         flex-direction: column;
         justify-content: space-between;
     }
+
+    .plan-card img {
+        width: 100%;
+    }
+
+@media (max-width: 1439px) {
+    .planirovka-content {       
+        grid-template-rows: repeat(3, 650px);       
+    }  
+    
 }
 
 @media (max-width: 833px) {

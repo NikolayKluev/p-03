@@ -1,5 +1,4 @@
-@media (max-width: 1439px) {
-    .footer-logo {
+.footer-logo {
         color: white;
         width: 50%;
     }
@@ -10,6 +9,10 @@
         color: white;
         font-style: normal;
     }
+
+
+@media (max-width: 1439px) {
+    
 }
 
 @media (max-width: 833px) {

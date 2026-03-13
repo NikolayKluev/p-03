@@ -1,6 +1,4 @@
-@media (max-width: 1439px) {
-
-    .cons,
+.cons,
     footer {
         gap: 10%;
     }
@@ -53,6 +51,12 @@
         color: #2c3878;
         cursor: pointer;
     }
+
+
+
+@media (max-width: 1439px) {
+
+    
     
 }
 

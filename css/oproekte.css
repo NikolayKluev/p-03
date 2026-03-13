@@ -1,57 +1,57 @@
-@media (max-width: 1439px) {
-
-    .oproekte-header {
-        width: 60%;
-    }
-
-    .header-text {
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-    }
-
-    .header-text p {
-        font-family: 'Mon-Med';
-        font-size: 16px;
-        color: black;
-        margin-block-start: 0;
-        margin-block-end: 0;
-    }
-    
-    .oproekte-fishki {
-        display: grid;
-        grid-template-columns: repeat(2, 1fr);
-        grid-template-rows: repeat(3, 120px);
-        background-color: #2c3878;
-        justify-content: center;
-        align-items: center;
-        padding: 50px;
-    }
-
-    .fishki-card {
-        display: flex;
-        width: 90%;
-        height: 100px;
-        gap: 20px;
-    }
-
-    .fishki-card p {
-        font-family: 'Mon-SB';
-        font-size: 20px;
-        line-height: 120%;
-        color: white;
-    }
-
-    .oproekte-location {
-        padding-left: 40%;
-        padding-right: 10%;
-    }
-
-    .map {
-        width: 100%;
-        height: 436px;
-    }
+.oproekte-header {
+    width: 60%;
 }
+
+.header-text {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-text p {
+    font-family: 'Mon-Med';
+    font-size: 16px;
+    color: black;
+    margin-block-start: 0;
+    margin-block-end: 0;
+}
+
+.oproekte-fishki {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(3, 120px);
+    background-color: #2c3878;
+    justify-content: center;
+    align-items: center;
+    padding: 50px;
+}
+
+.fishki-card {
+    display: flex;
+    width: 90%;
+    height: 100px;
+    gap: 20px;
+}
+
+.fishki-card p {
+    font-family: 'Mon-SB';
+    font-size: 20px;
+    line-height: 120%;
+    color: white;
+}
+
+.oproekte-location {
+    padding-left: 40%;
+    padding-right: 10%;
+}
+
+.map {
+    width: 100%;
+    height: 436px;
+}
+
+
+@media (max-width: 1439px) {}
 
 @media (max-width: 833px) {
 
@@ -81,7 +81,7 @@
     }
 
     .oproekte-fishki {
-        padding: 50px 20px;        
+        padding: 50px 20px;
     }
 
     .fishki-card {

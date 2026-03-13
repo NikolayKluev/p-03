@@ -1,6 +1,4 @@
-@media (max-width: 1439px) { 
-
-    .podrobno-content {
+.podrobno-content {
         display: flex;
         align-items: center;
         gap: 20%;        
@@ -23,6 +21,11 @@
     .button-pod {
         width: 230px;
     }
+
+
+@media (max-width: 1439px) { 
+
+    
 }
 
 @media (max-width: 833px) {

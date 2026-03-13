@@ -1,8 +1,11 @@
-@media (max-width: 1439px) {
-    .raspol-content {
+.raspol-content {
         width: 100%;
         height: 825px;
     }
+
+
+@media (max-width: 1439px) {
+    
 }
 
 @media (max-width: 833px) {

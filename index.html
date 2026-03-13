@@ -28,11 +28,11 @@
         <section class="hero">
             <div class="hero-header">
                 <h1>Офисы класса “А” <br>в бизнес-квартале “Ясенево”</h1>
-                <div class="hr">
+                <div class="hr" id="hr">
                     <hr>
                 </div>
             </div>
-            <div class="param">
+            <div class="param" id="param">
                 <div class="min">
                     <div class="text-big">1 мин</div>
                     <div class="text-little">пешком от метро</div>
@@ -55,7 +55,7 @@
             </div>
         </section>
 
-        <section class="oproekte">
+        <section class="oproekte" id="oproekte">
             <div class="oproekte-header">
                 <div class="header-text">
                     <p>О ПРОЕКТЕ</p>
@@ -101,10 +101,14 @@
                     кабинет врача, йога-класс и многое другое.</p>
                 <button class="button" onclick="location.href='planirovka.html'">Узнать больше</button>
             </div>
-            <div class="map"></div>
+            <div class="map">
+                <iframe
+                    src="https://yandex.ru/map-widget/v1/?ll=37.489893%2C55.631955&utm_campaign=desktop&utm_medium=search&utm_source=maps&z=16.38"
+                    width="100%" height="100%" allowfullscreen="true"></iframe>
+            </div>
         </section>
 
-        <section class="infra">
+        <section class="infra" id="infra">
             <div class="oproekte-header">
                 <div class="header-text">
                     <p>ИНФРАСТРУКТУРА</p>
@@ -138,7 +142,7 @@
             </div>
         </section>
 
-        <section class="podrobno">
+        <section class="podrobno" id="podrobno">
             <div class="oproekte-header">
                 <div class="header-text">
                     <p>ПОДРОБНО</p>
@@ -166,12 +170,12 @@
                 </div>
                 <div>
                     <img src="images/image6.png" alt="pdf">
-                </div>                
+                </div>
             </div>
             <button class="button-pod">Скачать презентацию</button>
         </section>
 
-        <section class="cons">
+        <section class="cons" id="cons">
             <p>
                 Подберем лучшее помещение под ваши задачи, основываясь на аналитике бизнес-среды в локации.
             </p>
@@ -193,6 +197,9 @@
             +7 (495) 221-40-22
         </address>
     </footer>
+    <script src="scripts/pos_param.js"></script>
+    <script type="module" src="scripts/appearence.js"></script>
+    <script type="module" src="scripts/appearence_card.js"></script>
 </body>
 
 </html>
